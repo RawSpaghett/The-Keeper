@@ -58,7 +58,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
 	float Cooldown = 0.0f;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite)
-	bool bOnce;
+	bool bOnce = false;
 };
 
 USTRUCT(BlueprintType)
@@ -78,7 +78,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Event Data")
 	FGameplayTagQuery TagQuery;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Event Data")
-	bool bPlayerTagContainer;
+	bool bPlayerTagContainer = false;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Event Data")
 	FEventConditions ConditionData;
 
